@@ -1,6 +1,7 @@
 See the main constructions https://getbootstrap.com/docs/4.0/components/navs/#javascript-behavior
 # Syntax
 ```php
+<?php
 $this->bs4->tabs(array $tabs, array $options);
 ```
 Example construction out
