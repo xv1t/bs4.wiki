@@ -34,7 +34,8 @@ $this->bs4->tabs([
         'Tab2' => 'Content2',
         'Tab3' => 'Content3',
         '-', // menu divider 
-        'Header' => [  // Header
+        'Header label' => '#', //Header text between dropdown elements
+        'Header' => [  // Header with options
           'header' => true
         ],
         'Tab4' => [
