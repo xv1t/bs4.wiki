@@ -32,11 +32,16 @@ $this->bs4->tabs([
   'Dropdown tab' => [
      'dropdown' => [
         'Tab2' => 'Content2',
-        'Tab3' => 'Content3'
+        'Tab3' => 'Content3',
+        '-', // menu divider 
+        'Header' => [  // Header
+          'header' => true
+        ]
      ]
   ]
 ]);
 ```
+
 # Tab options
 ```php
 $this->bs4->tabs([
