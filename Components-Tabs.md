@@ -1,4 +1,4 @@
-See the main constructions https://getbootstrap.com/docs/4.0/components/navs/#tabs
+See the main constructions https://getbootstrap.com/docs/4.0/components/navs/#javascript-behavior
 # Syntax
 ```php
 $this->bs4->tabs(array $tabs, array $options);
