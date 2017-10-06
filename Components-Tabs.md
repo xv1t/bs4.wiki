@@ -38,6 +38,7 @@ $this->bs4->tabs([
 ]);
 ```
 # Tab options
+```php
 $this->bs4->tabs([
   'Tab1' => [
     'content' => 'Content 1',
@@ -59,3 +60,4 @@ $this->bs4->tabs([
    ]
  ]
 ]);
+```
