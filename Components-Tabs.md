@@ -36,6 +36,10 @@ $this->bs4->tabs([
         '-', // menu divider 
         'Header' => [  // Header
           'header' => true
+        ],
+        'Tab4' => [
+          'content' => 'Content4',
+          /* any HTML attr and options for pane, a, li */
         ]
      ]
   ]
